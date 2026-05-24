@@ -1,0 +1,35 @@
+{
+	"folders": [
+		{
+			"path": "../warp-stripping-project"
+		},
+		{
+			"path": "."
+		},
+		{
+			"name": "Vtuber-AI-assistant",
+			"path": "../Vtuber-AI-assistant"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"**/ui/src/platform/mac/**/*.h": "objective-c"
+		},
+		"graphql-config.load.rootDir": "graphql/",
+		"rust-analyzer.cargo.targetDir": true,
+		"powershell.codeFormatting.addWhitespaceAroundPipe": true,
+		"powershell.codeFormatting.alignPropertyValuePairs": false,
+		"powershell.codeFormatting.newLineAfterCloseBrace": false,
+		"powershell.codeFormatting.pipelineIndentationStyle": "IncreaseIndentationForFirstPipeline",
+		"powershell.codeFormatting.trimWhitespaceAroundPipe": true,
+		"powershell.codeFormatting.useConstantStrings": true,
+		"powershell.codeFormatting.whitespaceAfterSeparator": true,
+		"powershell.codeFormatting.whitespaceAroundOperator": true,
+		"powershell.codeFormatting.whitespaceBeforeOpenBrace": true,
+		"powershell.codeFormatting.whitespaceBeforeOpenParen": true,
+		"powershell.codeFormatting.whitespaceInsideBrace": true,
+		"powershell.scriptAnalysis.enable": true,
+		"powershell.scriptAnalysis.settingsPath": "./.PSScriptAnalyzerSettings.psd1",
+		"powershell.cwd": "Vtuber-AI-assistant"
+	}
+}

@@ -1,3 +1,5 @@
+import os
+from dotenv import load_dotenv
 from flask import Flask, render_template, jsonify
 
 app = Flask(__name__)
@@ -18,4 +20,6 @@ def status():
 
 if __name__ == '__main__':
     # Run the application in debug mode for development
-    app.run(debug=True, port=5000)
+    port = int(os.environ.get('PORT', 5000))
+    debug_mode = os.environ.get('FLASK_DEBUG', 'True') == 'True'
+    app.run(debug=debug_mode, port=port)

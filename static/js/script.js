@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    document.querySelectorAll('.feature-card, .tech-item').forEach(el => {
+    document.querySelectorAll('.feature-card, .tech-item, .card').forEach(el => {
         observer.observe(el);
     });
 });

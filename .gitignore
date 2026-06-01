@@ -10,3 +10,21 @@ ENV/
 .idea/
 *.swp
 *.bak
+
+# Log files
+*.log
+flask*.log
+
+# Script artifacts (project-specific helper scripts)
+*.bat
+*.ps1
+
+# Service binaries
+project-harmony-service.exe
+project-harmony-service.xml
+
+# Reference documents
+docs/
+
+# Windows artifact
+nul

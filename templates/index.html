@@ -1,107 +1,486 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modern Template | Educational Reference</title>
+    <meta name="description" content="Project Harmony — An episodic superhero saga at the intersection of science fiction and Christianity. Where chaos and control collide.">
+    <title>Project Harmony | The Intersection of Sci-Fi & Sacred</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Skip to main content (Accessibility) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
     <header>
         <nav class="container">
-            <a href="#" class="logo">WebTemplate</a>
+            <a href="#" class="logo">
+                <span class="logo-symbol">&#x2726;</span>
+                <span class="logo-text">Project Harmony</span>
+            </a>
             <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#tech">Technologies</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="/characters">Character Gallery</a></li>
+                <li><a href="/hub">Character Hub</a></li>
+                <li><a href="/relationship">David &amp; Sarah</a></li>
+                <li><a href="/armonia">Armonia</a></li>
+                <li><a href="/sarah">Sarah Bellwether</a></li>
+                <li><a href="/david">David Serani</a></li>
+                <li><a href="/sakura">Sakura AI</a></li>
+                <li><a href="/world">World Encyclopedia</a></li>
+                <li><a href="/story">Read Episode I</a></li>
+                <li><a href="#alters">The Alters</a></li>
+                <li><a href="#powers">Powers</a></li>
+                <li><a href="#world">The World</a></li>
+                <li><a href="#synopsis">Synopsis</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li class="theme-toggle-nav-item">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" type="button">
+                        <span class="toggle-icon" aria-hidden="true">&#x2600;</span>
+                        <span class="toggle-tooltip">Switch to light mode</span>
+                    </button>
+                </li>
             </ul>
+            <button class="mobile-toggle" aria-label="Toggle navigation">&#9776;</button>
         </nav>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="container hero-content">
-                <h1 class="fade-in">Start Your Next <span>Big Project</span></h1>
-                <p class="fade-in delay-1">A simple yet powerful full-stack template using HTML, CSS, JS, and Python. Perfect for learning and rapid prototyping.</p>
-                <div class="hero-btns fade-in delay-2">
-                    <a href="#features" class="btn btn-primary">Get Started</a>
-                    <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">View on GitHub</a>
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-content container">
+                <div class="hero-badge">
+                    <span class="badge-pulse"></span>
+                    An Episodic Superhero Saga
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Project</span>
+                    <span class="title-line title-harmony">Harmony</span>
+                </h1>
+                <p class="hero-subtitle">
+                    At the crossroads of science fiction and Christianity,<br>
+                    one girl holds the paradox of chaos and control.
+                </p>
+                <p class="hero-quote">
+                    "She is the weapon they built, the god they fear,<br>and the daughter they never expected."
+                </p>
+                <div class="hero-btns">
+                    <a href="#alters" class="btn btn-primary">Meet the Alters</a>
+                    <a href="#synopsis" class="btn btn-secondary">Read the Synopsis</a>
                 </div>
             </div>
-            <div class="hero-bg-accent"></div>
-        </section>
-
-        <section id="features" class="features container">
-            <div class="section-title">
-                <h2>Key Features</h2>
-                <p>Designed for clarity and reusability.</p>
-            </div>
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <div class="icon">🎨</div>
-                    <h3>Modern Design</h3>
-                    <p>Clean, responsive, and aesthetic layout with smooth transitions.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="icon">🐍</div>
-                    <h3>Python Backend</h3>
-                    <p>Powered by Flask, providing a robust yet simple server-side logic.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="icon">📘</div>
-                    <h3>Educational</h3>
-                    <p>Well-documented code following the best practices for beginners.</p>
-                </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll to discover</span>
+                <div class="scroll-arrow">&#x2193;</div>
             </div>
         </section>
 
-        <section id="tech" class="tech-stack container">
-            <div class="section-title">
-                <h2>The Stack</h2>
-                <p>Built with modern and reliable technologies.</p>
-            </div>
-            <div class="tech-grid">
-                <div class="tech-item">HTML5</div>
-                <div class="tech-item">CSS3</div>
-                <div class="tech-item">JavaScript</div>
-                <div class="tech-item">Python</div>
-                <div class="tech-item">Flask</div>
-            </div>
-        </section>
-
-        <section class="api-demo container">
-            <div class="card">
-                <h3>API Interactivity</h3>
-                <p>Click the button below to fetch data from the Python backend.</p>
-                <button id="fetch-btn" class="btn btn-primary">Check Server Status</button>
-                <div id="api-response" class="response-box">
-                    Response will appear here...
+        <!-- The Paradox Section -->
+        <section class="paradox" id="paradox">
+            <div class="container">
+                <div class="section-title">
+                    <h2>The <span>Paradox</span> of Harmony</h2>
+                    <p>Two warring bloodlines. One impossible child.</p>
+                </div>
+                <div class="paradox-grid">
+                    <div class="paradox-card serani">
+                        <div class="paradox-icon">&#x271D;</div>
+                        <h3>House Serani</h3>
+                        <p class="paradox-domain">The Sacred Sector</p>
+                        <p>Scientists of the church. Theologians who wield microscopes and scripture with equal reverence. They seek God through the lens of empirical truth.</p>
+                        <div class="paradox-motto">"Faith through understanding."</div>
+                    </div>
+                    <div class="paradox-divider">
+                        <div class="divider-symbol">&#x269B;</div>
+                        <span>vs</span>
+                    </div>
+                    <div class="paradox-card bellwether">
+                        <div class="paradox-icon">&#x221E;</div>
+                        <h3>House Bellwether</h3>
+                        <p class="paradox-domain">The Secular Sector</p>
+                        <p>Spiritualists of the laboratory. Atheists who seek transcendence through pure empiricism. They chase the divine in data.</p>
+                        <div class="paradox-motto">"Understanding through truth."</div>
+                    </div>
+                </div>
+                <div class="paradox-conclusion">
+                    <p>From this contradiction, <strong>Harmony Nasira Susan Amina Lee Serani-Bellwether</strong> was born — a living paradox, both chaos and control incarnate.</p>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="contact container">
-            <div class="section-title">
-                <h2>Contact Us</h2>
-                <p>Have questions? Reach out to our team.</p>
+        <!-- Character Profile Section -->
+        <section class="profile" id="profile">
+            <div class="container">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <h2>Harmony Serani-Bellwether</h2>
+                        <div class="profile-iq">
+                            <span class="iq-number">297</span>
+                            <span class="iq-label">IQ</span>
+                        </div>
+                    </div>
+                    <div class="profile-grid">
+                        <div class="profile-info">
+                            <p class="profile-intro">
+                                Harmony doesn't want to be a superhero. She fears success as deeply as she fears failure. Yet the universe has other plans — galactic, universal, and multiversal threats converge on Earth because of her mere existence. She is simultaneously weapon and sanctuary, destroyer and bride.
+                            </p>
+                            <div class="profile-aliases">
+                                <span class="alias-tag">The Pastor's Heiress</span>
+                                <span class="alias-tag">The Beautiful Bride</span>
+                                <span class="alias-tag">Project Concord</span>
+                                <span class="alias-tag">Project Melody</span>
+                            </div>
+                            <div class="profile-detail">
+                                <p><strong>Raised by two worlds:</strong> Her father David was given to Catholics; her mother Sarah to Christian nationalists. Each day, a different parent — a spy-family of faith, watching over a child born without a home.</p>
+                            </div>
+
+                            <a href="/armonia" class="btn btn-secondary" style="margin-top:1rem;">View Full Profile →</a>
+                        <div class="profile-conditions">
+                            <h3>Conditions &amp; Powers</h3>
+                            <ul class="condition-list">
+                                <li><span class="condition-icon">&#x23F3;</span> <strong>ASD</strong> &rarr; Time Control</li>
+                                <li><span class="condition-icon">&#x26A1;</span> <strong>ADHD</strong> &rarr; Superspeed &amp; Teleportation</li>
+                                <li><span class="condition-icon">&#x1F32A;</span> <strong>Bipolar</strong> &rarr; Elemental &amp; Weather Manipulation</li>
+                                <li><span class="condition-icon">&#x1F52E;</span> <strong>Schizophrenia</strong> &rarr; Reality &amp; Dimensional Manipulation</li>
+                                <li><span class="condition-icon">&#x1F3AD;</span> <strong>DID</strong> &rarr; Shapeshifting</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="card">
-                <p>Email: <a href="mailto:TNTServices823@outlook.com">TNTServices823@outlook.com</a></p>
-                <p>Location: Digital Learning Center</p>
+        </section>
+
+        <!-- The Four Alters Section -->
+        <section class="alters" id="alters">
+            <div class="container">
+                <div class="section-title">
+                    <h2>The Four <span>Alignments</span></h2>
+                    <p>Each personality represents a facet of existence. Based on her environment — sacred, secular, or sinister — the corresponding alter fronts.</p>
+                </div>
+
+                <!-- Alter Navigation Tabs -->
+                <div class="alter-tabs">
+                    <button class="alter-tab active" data-alter="aurora">
+                        <span class="tab-symbol">&#x2726;</span>
+                        <span class="tab-name">Aurora</span>
+                        <span class="tab-sub">Sacred</span>
+                    </button>
+                    <button class="alter-tab" data-alter="zeronica">
+                        <span class="tab-symbol">&#x269B;</span>
+                        <span class="tab-name">Zeronica</span>
+                        <span class="tab-sub">Secular</span>
+                    </button>
+                    <button class="alter-tab" data-alter="serenity">
+                        <span class="tab-symbol">&#x2620;</span>
+                        <span class="tab-name">Serenity</span>
+                        <span class="tab-sub">Sinister</span>
+                    </button>
+                    <button class="alter-tab" data-alter="ranibell">
+                        <span class="tab-symbol">&#x25CB;</span>
+                        <span class="tab-name">Rani-Bell</span>
+                        <span class="tab-sub">Calm</span>
+                    </button>
+                </div>
+
+                <!-- Alter Panels -->
+                <div class="alter-panels">
+                    <div class="alter-panel active" id="panel-aurora">
+                        <div class="alter-card">
+                            <div class="alter-visual sacred-bg">
+                                <div class="alter-nameplate">
+                                    <h3>Aurora Grace Serani</h3>
+                                    <span class="alter-alignment sacred">Sacred</span>
+                                    <span class="alter-role">The Mother &bull; The Timekeeper</span>
+                                </div>
+                            </div>
+                                                        <div class="alter-details">
+                                <div class="alter-power">
+                                    <span class="power-label">Power</span>
+                                    <span class="power-value">Chronokinesis — Mastery over time itself</span>
+                                </div>
+                                <p class="alter-desc">
+                                    "Mother" in every language, Aurora embodies divine love and temporal sovereignty. She is the Pastor's Heiress, the Beautiful Bride — the Body of Christ incarnate. When the sacred calls, Aurora answers with timeless grace. The Clockwork Clergy of the Brass Vatican reveres her as a living saint.
+                                </p>
+                                <div class="alter-trigger">
+                                    <span>Fronts during:</span> Sacred spaces, prayer, scripture, acts of worship
+                                </div>
+                                <a href="/characters" class="btn btn-secondary btn-sm" style="margin-top:0.75rem; font-size:0.85rem;">View Full Profile in Gallery →</a>
+                            </div>
+
+                    <div class="alter-panel" id="panel-zeronica">
+                        <div class="alter-card">
+                            <div class="alter-visual secular-bg">
+                                <div class="alter-nameplate">
+                                    <h3>Zeronica</h3>
+                                    <span class="alter-alignment secular">Secular</span>
+                                    <span class="alter-role">The Scientist &bull; The Realist</span>
+                                </div>
+                            </div>
+                                                        <div class="alter-details">
+                                <div class="alter-power">
+                                    <span class="power-label">Power</span>
+                                    <span class="power-value">Reality Manipulation — Bending the fabric of existence</span>
+                                </div>
+                                <p class="alter-desc">
+                                    Cold logic meets relentless inquiry. Zeronica sees the universe as a system of equations waiting to be solved. She is the voice of empiricism — the Serani scientific legacy distilled into pure, uncompromising reason.
+                                </p>
+                                <div class="alter-trigger">
+                                    <span>Fronts during:</span> Laboratories, academic environments, scientific discourse
+                                </div>
+                                <a href="/characters" class="btn btn-secondary btn-sm" style="margin-top:0.75rem; font-size:0.85rem;">View Full Profile in Gallery →</a>
+                            </div>
+
+                    <div class="alter-panel" id="panel-serenity">
+                        <div class="alter-card">
+                            <div class="alter-visual sinister-bg">
+                                <div class="alter-nameplate">
+                                    <h3>Serenity / Mafiosa</h3>
+                                    <span class="alter-alignment sinister">Sinister</span>
+                                    <span class="alter-role">The Storm &bull; The Vindicator</span>
+                                </div>
+                            </div>
+                                                        <div class="alter-details">
+                                <div class="alter-power">
+                                    <span class="power-label">Power</span>
+                                    <span class="power-value">Elemental Mastery — Command of weather, lightning, and tempest</span>
+                                </div>
+                                <p class="alter-desc">
+                                    Wrath and grace intertwined. Serenity is the calm before the storm; Mafiosa is the hurricane. Among the apocalyptic alters she is Vindicator, Annihilator, and Liberator — chaos given terrifying form.
+                                </p>
+                                <div class="alter-trigger">
+                                    <span>Fronts during:</span> Conflict, injustice, high stress, threats to the innocent
+                                </div>
+                                <a href="/characters" class="btn btn-secondary btn-sm" style="margin-top:0.75rem; font-size:0.85rem;">View Full Profile in Gallery →</a>
+                            </div>
+
+                    <div class="alter-panel" id="panel-ranibell">
+                        <div class="alter-card">
+                            <div class="alter-visual calm-bg">
+                                <div class="alter-nameplate">
+                                    <h3>Rani-Bell</h3>
+                                    <span class="alter-alignment calm">Calm</span>
+                                    <span class="alter-role">The Stillness &bull; The Center</span>
+                                </div>
+                            </div>
+                                                        <div class="alter-details">
+                                <div class="alter-power">
+                                    <span class="power-label">Power</span>
+                                    <span class="power-value">Equilibrium — The null-point where all forces cancel</span>
+                                </div>
+                                <p class="alter-desc">
+                                    Beyond alignment. Rani-Bell is the personification of Calm itself — the eye of every storm, the silence between heartbeats. When all other alters rage and reality fractures, Rani-Bell brings the stillness that holds everything together.
+                                </p>
+                                <div class="alter-trigger">
+                                    <span>Fronts during:</span> Meditation, deep focus, moments of absolute necessity
+                                </div>
+                                <a href="/characters" class="btn btn-secondary btn-sm" style="margin-top:0.75rem; font-size:0.85rem;">View Full Profile in Gallery →</a>
+                            </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Powers & Conditions Detailed -->
+        <section class="powers" id="powers">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Comorbid <span>Genesis</span></h2>
+                    <p>Her conditions are not weaknesses — they are the architecture of her power. Each diagnosis maps to a dominion over reality.</p>
+                </div>
+                <div class="powers-grid">
+                    <div class="power-card">
+                        <div class="power-icon">&#x23F3;</div>
+                        <h3>Autism Spectrum</h3>
+                        <div class="power-ability">Time Control</div>
+                        <p>Her asynchronous development grants her an intrinsic understanding of temporal flow. She perceives time as a spatial dimension — malleable, navigable, hers to command.</p>
+                    </div>
+                    <div class="power-card">
+                        <div class="power-icon">&#x26A1;</div>
+                        <h3>ADHD</h3>
+                        <div class="power-ability">Superspeed &amp; Teleportation</div>
+                        <p>Her scattered attention is, in truth, distributed consciousness. She exists in multiple points simultaneously — a mind that races faster than light itself.</p>
+                    </div>
+                    <div class="power-card">
+                        <div class="power-icon">&#x1F32A;</div>
+                        <h3>Bipolar Disorder</h3>
+                        <div class="power-ability">Elemental &amp; Weather Mastery</div>
+                        <p>The oscillation between extremes mirrors nature's own cycles. Mania summons hurricanes; the depressive calm bends the very elements to her will.</p>
+                    </div>
+                    <div class="power-card">
+                        <div class="power-icon">&#x1F52E;</div>
+                        <h3>Schizophrenia</h3>
+                        <div class="power-ability">Reality &amp; Dimensional Control</div>
+                        <p>What the world calls hallucination, she knows as dimensional bleed-through. She perceives and manipulates the membranes between realities.</p>
+                    </div>
+                    <div class="power-card">
+                        <div class="power-icon">&#x1F3AD;</div>
+                        <h3>Dissociative Identity Disorder</h3>
+                        <div class="power-ability">Shapeshifting</div>
+                        <p>Her fractured self is her greatest weapon. Each alter carries a unique physical form, abilities, and perspective — a legion within a single vessel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Companion -->
+        <section class="sakura" id="sakura">
+            <div class="container">
+                <div class="sakura-card">
+                    <div class="sakura-visual">
+                        <div class="sakura-orb"></div>
+                    </div>
+                    <div class="sakura-info">
+                        <h2>Sakura <span class="sakura-subtitle">The AI from a Failed Timeline</span></h2>
+                        <p>Sakura is not just artificial intelligence — she is <strong>Harmony from a future that never was</strong>. Constructed from the consciousness of a timeline that collapsed, Sakura serves as guide, confidante, and living memory. She knows what Harmony could become... and what must never happen again.</p>
+                        <div class="sakura-quote">"I am the echo of a path not taken. I exist so she never has to walk it alone."</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The World Section -->
+        <section class="world" id="world">
+            <div class="container">
+                <div class="section-title">
+                    <h2>The <span>World</span></h2>
+                    <p>A science fiction universe forged from every flavor of punk.</p>
+                </div>
+                <div class="world-grid">
+                    <div class="world-card steampunk">
+                        <h3>Steampunk</h3>
+                        <p>Brass cathedrals and clockwork sanctuaries. The sacred sector hums with steam-driven organs and gear-work confessionals. Faith runs on pressure valves and polished copper.</p>
+                    </div>
+                    <div class="world-card cyberpunk">
+                        <h3>Cyberpunk</h3>
+                        <p>Neon-drenched megacities where corporate theologies battle for souls. Neural implants broadcast scripture; hackers are the new prophets. High tech, low faith.</p>
+                    </div>
+                    <div class="world-card dieselpunk">
+                        <h3>Dieselpunk</h3>
+                        <p>The war-torn frontier between sacred and secular. Massive iron war machines carry chaplains into battle. Oil and holy water mix in the trenches of belief.</p>
+                    </div>
+                    <div class="world-card biopunk">
+                        <h3>Biopunk</h3>
+                        <p>Genetic modification meets divine creation. Bio-engineered choirs sing in frequencies that alter DNA. The question "What is humanity?" is debated in flesh and code.</p>
+                    </div>
+                    <div class="world-card solarpunk">
+                        <h3>Solarpunk</h3>
+                        <p>Eden reclaimed through technology. Green spires rise above the smog — gardens in the sky where the sacred and natural coexist in radiant harmony.</p>
+                    </div>
+                    <div class="world-card nanopunk">
+                        <h3>Nanopunk</h3>
+                        <p>Reality rewritten at the atomic scale. Nanite swarms form temporary cathedrals. The line between miracle and machinery vanishes at the molecular level.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apocalyptic Alters -->
+        <section class="apocalyptic" id="apocalyptic">
+            <div class="container">
+                <div class="section-title">
+                    <h2>The <span>Apocalyptic</span> Alters</h2>
+                    <p>When the multiverse threatens, these aspects rise.</p>
+                </div>
+                <div class="apo-grid">
+                    <div class="apo-card"><span class="apo-name">Vindicator</span><span class="apo-line"></span><span class="apo-aspect">Righteous Judgment</span></div>
+                    <div class="apo-card"><span class="apo-name">Annihilator</span><span class="apo-line"></span><span class="apo-aspect">Total Dissolution</span></div>
+                    <div class="apo-card"><span class="apo-name">Disintegrator</span><span class="apo-line"></span><span class="apo-aspect">Atomic Deconstruction</span></div>
+                    <div class="apo-card"><span class="apo-name">Nullifier</span><span class="apo-line"></span><span class="apo-aspect">Power Negation</span></div>
+                    <div class="apo-card"><span class="apo-name">Assimilator</span><span class="apo-line"></span><span class="apo-aspect">Absorption &amp; Integration</span></div>
+                    <div class="apo-card"><span class="apo-name">Liberator</span><span class="apo-line"></span><span class="apo-aspect">Freedom Through Fire</span></div>
+                    <div class="apo-card discord"><span class="apo-name">Discord</span><span class="apo-line"></span><span class="apo-aspect">The Antithesis of Harmony</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Synopsis Section -->
+        <section class="synopsis" id="synopsis">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Episode <span>Synopsis</span></h2>
+                    <p>The story begins when the multiverse notices Earth has a new variable.</p>
+                </div>
+                <div class="synopsis-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Episode I: Awakening</h3>
+                            <p>Harmony discovers she is not merely a girl with conditions — she is a project. The Serani-Bellwether experiment has succeeded beyond all projections, and the galactic powers have taken notice. They do not see a child. They see a challenge.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Episode II: Fracture</h3>
+                            <p>As the alters vie for control, Harmony must learn to code-switch between identities under pressure. But stress is destabilizing the system, and the Apocalyptic Alters are beginning to stir. Sakura warns of a timeline that ended in fire.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Episode III: Convergence</h3>
+                            <p>Universal and multiversal threats descend upon Earth. Interstellar empires, dimensional conquerors, and entities from beyond reality itself — all drawn by the impossible anomaly that is Harmony Serani-Bellwether.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Episode IV: Harmony</h3>
+                            <p>The paradox resolves. The four alignments must unite within a single purpose, or the multiverse will tear itself apart. Harmony must become what she was always meant to be — not a weapon, not a god, but the bridge between chaos and control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscribe Section -->
+        <section class="subscribe" id="subscribe">
+            <div class="container">
+                <div class="subscribe-card">
+                    <h2>Join the <span>Congregation</span></h2>
+                    <p>Be the first to know when Project Harmony launches. Updates, lore drops, and exclusive content delivered to your inbox.</p>
+                    <form id="subscribe-form" class="subscribe-form">
+                        <div class="input-group">
+                            <input type="email" id="sub-email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <div id="subscribe-message" class="subscribe-message"></div>
+                    </form>
+                </div>
             </div>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer>
         <div class="container footer-content">
-            <p>&copy; 2026 WebTemplate Project. Built for educational reference.</p>
+            <div class="footer-brand">
+                <span class="footer-symbol">&#x2726;</span>
+                <span>Project Harmony</span>
+            </div>
+            <p class="footer-tagline">Where science fiction meets sacred truth.</p>
+            <div class="footer-nav">
+                <a href="/hub">Character Hub</a>
+                <a href="/relationship">David &amp; Sarah</a>
+                <a href="/armonia">Armonia</a>
+                <a href="/sarah">Sarah Bellwether</a>
+                <a href="/david">David Serani</a>
+                <a href="/sakura">Sakura AI</a>
+                <a href="/world">World Encyclopedia</a>
+                <a href="#alters">The Alters</a>
+                <a href="#powers">Powers</a>
+                <a href="#world">World</a>
+                <a href="#synopsis">Synopsis</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Project Harmony. All rights reserved.</p>
         </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
 </html>

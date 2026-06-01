@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Armonia Nasira Susan Amina Lee Serani-Bellwether — The Multiversal Paradox. Original name of Harmony. A temporally collapsed existence with six alters, each commanding a fundamental force of reality.">
+    <title>Armonia | The Multiversal Paradox</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/armonia.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to main content (Accessibility) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">
+                <span class="logo-symbol">&#x2726;</span>
+                <span class="logo-text">Project Harmony</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/characters">Character Gallery</a></li>
+                <li><a href="/hub">Character Hub</a></li>
+                <li><a href="/sarah">Sarah Bellwether</a></li>
+                <li><a href="/david">David Serani</a></li>
+                <li><a href="/relationship">David &amp; Sarah</a></li>
+                <li><a href="/sakura">Sakura AI</a></li>
+                <li><a href="/world">World Encyclopedia</a></li>
+                <li><a href="/story">Read Episode I</a></li>
+                <li class="theme-toggle-nav-item">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" type="button">
+                        <span class="toggle-icon" aria-hidden="true">&#x2600;</span>
+                        <span class="toggle-tooltip">Switch to light mode</span>
+                    </button>
+                </li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Toggle navigation">&#9776;</button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- ============================================ -->
+        <!-- HERO — The Multiversal Paradox -->
+        <!-- ============================================ -->
+        <section class="arm-hero" id="hero">
+            <div class="container">
+                <div class="arm-hero-content">
+                    <div class="arm-hero-badge">
+                        <span class="arm-badge-pulse"></span>
+                        The Multiversal Paradox &bull; Project Harmony
+                    </div>
+                    <h1 class="arm-title">
+                        <span class="title-prefix">&#x2726; Original Name &bull; The Temporally Collapsed One &bull; Daughter of the Serani-Bellwether Union</span>
+                        <span class="arm-name">Armonia</span>
+                        <span class="arm-name-sub">Nasira Susan Amina Lee Serani-Bellwether</span>
+                        <span class="arm-codename">&#x2726; The Multiversal Paradox &bull; Carrier of Six Alters &bull; Intelligence Quotient: 297</span>
+                    </h1>
+                    <p class="arm-subtitle">
+                        A girl born from two warring bloodlines — the sacred scientists of House Serani and the 
+                        secular spiritualists of House Bellwether — Armonia carries within her fractured consciousness 
+                        the power to control time, manipulate reality, command the elements, embody perfect stillness, 
+                        outrun light, and shift her form at will. She is not a weapon. She is not a god. She is a door 
+                        that opens only from the inside.
+                    </p>
+                    <div class="arm-hero-quote">
+                        &ldquo;I am not a girl with conditions. I am a girl with horizons — each one broader than the last, 
+                        each one containing a self I am still learning to become. The doctors called it fragmentation. 
+                        I call it freedom.&rdquo;
+                        <br><span style="display:block; margin-top:0.75rem; font-size:0.8rem; color:var(--text-muted);">&mdash; Armonia, recorded during her first integrated consciousness session</span>
+                    </div>
+                </div>
+
+                <!-- Media Gallery -->
+                <div class="arm-media-gallery">
+                    <div class="arm-media-grid">
+                        <div class="arm-media-item primary">
+                            <video id="hero-video" muted loop playsinline preload="auto" poster="{{ url_for('static', filename='media/Armonia 3.jpg') }}">
+                                <source src="{{ url_for('static', filename='media/Armonia.mp4') }}" type="video/mp4">
+                            </video>
+                            <div class="arm-media-overlay">&#x25B6; Primary Form — The Temporally Collapsed One</div>
+                        </div>
+                        <div class="arm-media-item">
+                            <img src="{{ url_for('static', filename='media/Armonia 3.jpg') }}" alt="Armonia portrait — form 1" loading="lazy">
+                            <div class="arm-media-overlay">Form I</div>
+                        </div>
+                        <div class="arm-media-item">
+                            <img src="{{ url_for('static', filename='media/Armonia 4.jpg') }}" alt="Armonia portrait — form 2" loading="lazy">
+                            <div class="arm-media-overlay">Form II</div>
+                        </div>
+                        <div class="arm-media-item">
+                            <img src="{{ url_for('static', filename='media/Armonia 6.jpg') }}" alt="Armonia portrait — form 3" loading="lazy">
+                            <div class="arm-media-overlay">Form III</div>
+                        </div>
+                        <div class="arm-media-item">
+                            <img src="{{ url_for('static', filename='media/b0752421-5054-440e-a953-4795b8499f53.Armonia.jpg') }}" alt="Armonia portrait — form 4" loading="lazy">
+                            <div class="arm-media-overlay">Form IV</div>
+                        </div>
+                        <div class="arm-media-item">
+                            <video muted loop playsinline preload="auto" loading="lazy">
+                                <source src="{{ url_for('static', filename='media/Armonia 2.mp4') }}" type="video/mp4">
+                            </video>
+                            <div class="arm-media-overlay">&#x25B6; Temporal Shift</div>
+                        </div>
+                        <div class="arm-media-item">
+                            <video muted loop playsinline preload="auto" loading="lazy">
+                                <source src="{{ url_for('static', filename='media/Armonia 5.mp4') }}" type="video/mp4">
+                            </video>
+                            <div class="arm-media-overlay">&#x25B6; Reality Fold</div>
+                        </div>
+                    </div>
+                    <span class="arm-media-caption">&#x2726; Armonia's appearance is subject to change due to her multiversal and temporally collapsed existence &bull; Diagnoses: DID</span>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Explore Armonia's Profile</span>
+                <div class="scroll-arrow">&#x2193;</div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- IDENTITY — The Multiversal Paradox -->
+        <!-- ============================================ -->
+        <section class="arm-identity" id="identity">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>The <span>Multiversal</span> Paradox</h2>
+                    <p>A girl, a project, a prophecy — Armonia Nasira Susan Amina Lee Serani-Bellwether carries the weight of two warring bloodlines within a single fractured consciousness.</p>
+                </div>
+                <div class="arm-identity-grid">
+                    <div class="arm-identity-card identity-name">
+                        <span class="arm-identity-icon">&#x2726;</span>
+                        <h3>Identity &amp; Origin</h3>
+                        <p>
+                            <strong>Original Name:</strong> Armonia<br>
+                            <strong>Aliases:</strong> The Pastor's Heiress, The Beautiful Bride, Project Harmony, Project Concord, Project Melody<br>
+                            <strong>IQ:</strong> 297 — a number so far off the curve that the testing psychologist wept<br>
+                            <strong>Age:</strong> 15 at the time of the Fracture Event<br>
+                            <strong>Heritage:</strong> Serani-Bellwether — the living bridge between two warring bloodlines<br>
+                            <strong>Diagnosis:</strong> ASD, ADHD, Bipolar Disorder, Schizophrenia, Dissociative Identity Disorder
+                        </p>
+                        <div style="margin-top:0.75rem; display:flex; flex-wrap:wrap; gap:0.35rem;">
+                            <span class="arm-identity-tag gold">Serani</span>
+                            <span class="arm-identity-tag cyan">Bellwether</span>
+                            <span class="arm-identity-tag crimson">DID</span>
+                            <span class="arm-identity-tag lavender">Temporal Collapse</span>
+                        </div>
+                    </div>
+
+                    <div class="arm-identity-card identity-conditions">
+                        <span class="arm-identity-icon">&#x1F9EC;</span>
+                        <h3>Conditions as Architecture</h3>
+                        <p>
+                            Armonia's conditions are not weaknesses — they are the architecture of her power. Her 
+                            <strong>Autism Spectrum</strong> grants her perception of time as a spatial dimension. Her 
+                            <strong>ADHD</strong> distributes consciousness across multiple points, enabling superspeed 
+                            and teleportation. Her <strong>Bipolar Disorder</strong> mirrors nature's cycles, giving 
+                            her elemental and weather mastery. Her <strong>Schizophrenia</strong> allows her to perceive 
+                            and manipulate dimensional membranes. And her <strong>Dissociative Identity Disorder</strong> 
+                            — her fractured self — is her greatest weapon: shapeshifting into the physical form of 
+                            whichever alter is needed.
+                        </p>
+                        <div style="margin-top:0.75rem; display:flex; flex-wrap:wrap; gap:0.35rem;">
+                            <span class="arm-identity-tag gold">&#x23F0; Time Control</span>
+                            <span class="arm-identity-tag cyan">&#x1F310; Reality Manipulation</span>
+                            <span class="arm-identity-tag crimson">&#x26A1; Elemental Mastery</span>
+                            <span class="arm-identity-tag lavender">&#x25CB; Equilibrium</span>
+                            <span class="arm-identity-tag" style="border-color:rgba(255,107,107,0.2);color:var(--arm-coral);">&#x26A1; Superspeed</span>
+                            <span class="arm-identity-tag" style="border-color:rgba(147,112,219,0.2);color:var(--arm-prism);">&#x1F500; Shapeshifting</span>
+                        </div>
+                    </div>
+
+                    <div class="arm-identity-card identity-did">
+                        <span class="arm-identity-icon">&#x1F9D0;</span>
+                        <h3>The Dissociative Identity</h3>
+                        <p>
+                            The Serani-Bellwether Project created a consciousness vast enough to hold paradox — 
+                            but that vastness required division. Armonia's DID is not a disorder; it is the 
+                            <strong>architecture of an impossible mind</strong>. Each alter is a lens, a different 
+                            way of perceiving reality. And each lens gives her access to a different dimension of power. 
+                            The six alters — Aurora, Zeronica, Serenity/Mafiosa, Rani-Bell, Salinity, and Michelle — 
+                            are not separate people. They are facets of a single, fractured diamond, each one 
+                            reflecting a different light.
+                        </p>
+                        <div style="margin-top:0.75rem; display:flex; flex-wrap:wrap; gap:0.35rem;">
+                            <span class="arm-identity-tag gold">Aurora</span>
+                            <span class="arm-identity-tag cyan">Zeronica</span>
+                            <span class="arm-identity-tag crimson">Serenity</span>
+                            <span class="arm-identity-tag lavender">Rani-Bell</span>
+                            <span class="arm-identity-tag" style="border-color:rgba(255,107,107,0.2);color:var(--arm-coral);">Salinity</span>
+                            <span class="arm-identity-tag" style="border-color:rgba(147,112,219,0.2);color:var(--arm-prism);">Michelle</span>
+                        </div>
+                    </div>
+
+                    <div class="arm-identity-card identity-origin">
+                        <span class="arm-identity-icon">&#x1F331;</span>
+                        <h3>The Project's Origin</h3>
+                        <p>
+                            The Serani-Bellwether Project was conceived from a simple hypothesis: a child of both 
+                            bloodlines — David Serani and Sarah Bellwether — raised in alternating households, 
+                            exposed to both ideologies, might develop a consciousness capable of holding the 
+                            paradox of faith and science together. The hypothesis was correct. The outcome was 
+                            beyond all projections. Armonia was never a weapon. She was never a god. She was an 
+                            <strong>experiment in reconciliation</strong> — and the experiment succeeded beyond 
+                            anyone's imagination.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- QUOTE BREAK -->
+        <!-- ============================================ -->
+        <section class="arm-quote-break">
+            <div class="container">
+                <div class="arm-quote-block">
+                    <div class="arm-quote-marks">&ldquo;</div>
+                    <p>They asked me if I was afraid of my own mind. I told them: I am not afraid of the fracturing. I am afraid of what happens if I never learn to hold all the pieces at once. Because the pieces are not broken. They are keys. And every key opens a door that someone, somewhere, is trying to keep closed.</p>
+                    <div class="arm-quote-attribution">&mdash; Armonia, to Sakura, during their first integrated communion</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- THE ALTERS — Fractured Identities -->
+        <!-- ============================================ -->
+        <section class="arm-alters" id="alters">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>The Six <span>Alters</span></h2>
+                    <p>Aurora. Zeronica. Serenity &amp; Mafiosa. Rani-Bell. Salinity. Michelle. Six facets of a single fractured consciousness — each a key to a different dimension of power.</p>
+                    <p style="margin-top:0.75rem;"><a href="/characters" class="btn btn-secondary btn-sm">Explore Full Alter Dossiers →</a></p>
+                </div>
+                <div class="arm-alters-grid">
+                    <!-- Aurora — Sacred -->
+                    <div class="arm-alter-card alter-sacred">
+                        <div class="arm-alter-header">
+                            <span class="arm-alter-name">Aurora Grace Serani</span>
+                            <span class="arm-alter-badge">Sacred &bull; Mother</span>
+                        </div>
+                        <div class="arm-alter-sub">&#x2726; Chronokinesis — Mastery Over Time Itself</div>
+                        <p class="arm-alter-desc">
+                            The maternal heart of Armonia. Aurora embodies divine love and temporal sovereignty — 
+                            she is the Pastor's Heiress, the Beautiful Bride, the Body of Christ incarnate. When 
+                            Aurora fronts, time becomes a room she can walk through. She perceives past, present, 
+                            and future as a single, simultaneous landscape. The Clockwork Clergy of the Brass 
+                            Vatican reveres her as a living saint, the fulfillment of their prophecy of the 
+                            Timekeeper. She speaks with the cadences of scripture and the authority of someone 
+                            who has already seen every ending.
+                        </p>
+                        <div class="arm-alter-power">
+                            <strong>Trigger:</strong> Sacred spaces, prayer, scripture, acts of worship &bull; 
+                            <strong>Color:</strong> <span style="color:#FFD700;">&#x25CF;</span> Gold
+                        </div>
+                    </div>
+
+                    <!-- Zeronica — Secular -->
+                    <div class="arm-alter-card alter-secular">
+                        <div class="arm-alter-header">
+                            <span class="arm-alter-name">Zeronica</span>
+                            <span class="arm-alter-badge">Secular &bull; Scientist</span>
+                        </div>
+                        <div class="arm-alter-sub">&#x2726; Reality Manipulation — Bending the Fabric of Existence</div>
+                        <p class="arm-alter-desc">
+                            Cold logic meets relentless inquiry. Zeronica is the voice of reason, the empiricist 
+                            who sees the universe as equations waiting to be solved. When she fronts, she can 
+                            reach directly into data streams and reshape them, fold digital space as easily as 
+                            physical space, and rewrite the fundamental equations that govern reality. She carries 
+                            the Bellwether legacy of pure empirical transcendence — but she also carries the 
+                            loneliness of being the one alter who cannot accept answers she cannot prove.
+                        </p>
+                        <div class="arm-alter-power">
+                            <strong>Trigger:</strong> Laboratories, academic environments, scientific discourse &bull; 
+                            <strong>Color:</strong> <span style="color:#00D4FF;">&#x25CF;</span> Cyan
+                        </div>
+                    </div>
+
+                    <!-- Serenity/Mafiosa — Sinister -->
+                    <div class="arm-alter-card alter-sinister">
+                        <div class="arm-alter-header">
+                            <span class="arm-alter-name">Serenity &amp; Mafiosa</span>
+                            <span class="arm-alter-badge">Sinister &bull; Storm</span>
+                        </div>
+                        <div class="arm-alter-sub">&#x2726; Elemental Mastery — Command of Weather, Lightning, and Tempest</div>
+                        <p class="arm-alter-desc">
+                            Wrath and grace intertwined. Serenity is the calm before the storm; Mafiosa is the 
+                            hurricane. Together they are the Vindicator, Annihilator, and Liberator — chaos given 
+                            form. When injustice triggers their emergence, the sky boils with purple and crimson 
+                            clouds, lightning forks from their hands with surgical precision, and the very air 
+                            crackles with their fury. They are the most feared alter — and the one most likely 
+                            to protect the innocent when no one else will. Their rage is not madness. It is 
+                            moral outrage given weather.
+                        </p>
+                        <div class="arm-alter-power">
+                            <strong>Trigger:</strong> Conflict, injustice, high stress, threats to the innocent &bull; 
+                            <strong>Color:</strong> <span style="color:#C41E3A;">&#x25CF;</span> Crimson
+                        </div>
+                    </div>
+
+                    <!-- Rani-Bell — Calm -->
+                    <div class="arm-alter-card alter-calm">
+                        <div class="arm-alter-header">
+                            <span class="arm-alter-name">Rani-Bell</span>
+                            <span class="arm-alter-badge">Calm &bull; Stillness</span>
+                        </div>
+                        <div class="arm-alter-sub">&#x2726; Equilibrium — The Null-Point Where All Forces Cancel</div>
+                        <p class="arm-alter-desc">
+                            Beyond alignment. Rani-Bell is the personification of Calm itself — the eye of every 
+                            storm, the silence between heartbeats. When all other alters rage, Rani-Bell brings 
+                            stillness. She is not Sacred, not Secular, not Sinister — she is the canvas before 
+                            the painting, the silence before the symphony. When Rani-Bell fronts, measurements 
+                            flatline to null, as if the very concept of measurement has been suspended. She is 
+                            the only reason Armonia survives the chaos of her own mind.
+                        </p>
+                        <div class="arm-alter-power">
+                            <strong>Trigger:</strong> Meditation, deep focus, moments of absolute necessity &bull; 
+                            <strong>Color:</strong> <span style="color:#B8A9C9;">&#x25CF;</span> Lavender
+                        </div>
+                    </div>
+
+                    <!-- Salinity — Velocity -->
+                    <div class="arm-alter-card alter-velocity">
+                        <div class="arm-alter-header">
+                            <span class="arm-alter-name">Salinity</span>
+                            <span class="arm-alter-badge">Sacred / Secular &bull; Velocity</span>
+                        </div>
+                        <div class="arm-alter-sub">&#x2726; Superspeed — Faster Than Light, Swifter Than Thought</div>
+                        <p class="arm-alter-desc">
+                            The alter of pure motion. Salinity embodies Armonia's ADHD-driven hyper-velocity — 
+                            she exists between moments, racing across timelines and dimensions in the blink of an 
+                            eye. Where Aurora commands time, Salinity outruns it. She is a blur of coral and gold, 
+                            a comet streaking through the fabric of reality. She is the one who carries Armonia 
+                            through danger faster than thought, the one who sees every possible path and chooses 
+                            the swiftest. To be Salinity is to be always arriving, never fully present — a 
+                            beautiful, terrifying freedom.
+                        </p>
+                        <div class="arm-alter-power">
+                            <strong>Trigger:</strong> High stimulation, urgency, moments requiring instant action &bull; 
+                            <strong>Color:</strong> <span style="color:#FF6B6B;">&#x25CF;</span> Coral
+                        </div>
+                    </div>
+
+                    <!-- Michelle — Mirror -->
+                    <div class="arm-alter-card alter-mirror">
+                        <div class="arm-alter-header">
+                            <span class="arm-alter-name">Michelle</span>
+                            <span class="arm-alter-badge">All / None &bull; Mirror</span>
+                        </div>
+                        <div class="arm-alter-sub">&#x2726; Shapeshifting — Physical Manifestation of Every Alter</div>
+                        <p class="arm-alter-desc">
+                            The vessel through which all alters gain physical form. Michelle is the embodiment 
+                            of Armonia's Dissociative Identity Disorder — the shapeshifter who wears each 
+                            personality like a different skin. She is not a personality herself, but the canvas 
+                            upon which all others are painted. When no alter is fronting, Michelle exists as a 
+                            soft, ambiguous presence — a face that could be anyone, a form that defies 
+                            categorization. She is the most important alter, and the one most often forgotten. 
+                            Without Michelle, none of the others could exist in the physical world.
+                        </p>
+                        <div class="arm-alter-power">
+                            <strong>Trigger:</strong> Identity flux, alter transitions, moments of self-redefinition &bull; 
+                            <strong>Color:</strong> <span style="color:#9370DB;">&#x25CF;</span> Prism
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- APPEARANCE — Temporally Collapsed -->
+        <!-- ============================================ -->
+        <section class="arm-appearance" id="appearance">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>Temporally <span>Collapsed</span> Appearance</h2>
+                    <p>Her form is not fixed — it shifts with the timeline, the alter, the moment. A multiversal existence rendered in flesh.</p>
+                </div>
+                <div class="arm-appearance-grid">
+                    <div class="arm-appearance-visual">
+                        <video muted loop playsinline preload="auto" poster="{{ url_for('static', filename='media/Armonia 4.jpg') }}">
+                            <source src="{{ url_for('static', filename='media/Armonia.mp4') }}" type="video/mp4">
+                        </video>
+                        <div class="arm-visual-overlay">&#x25B6; Armonia — The Multiversal Paradox in Temporal Flux</div>
+                    </div>
+
+                    <div class="arm-appearance-detail">
+                        <h3>The <span>Shifting</span> Form</h3>
+                        <p>
+                            <strong>Armonia's appearance is subject to change</strong> due to her multiversal and 
+                            temporally collapsed existence. Her Dissociative Identity Disorder is not merely a 
+                            medical diagnosis — it is the mechanism by which her form adapts to the demands of 
+                            reality itself.
+                        </p>
+                        <p>
+                            At her core, she is a teenage girl of mixed heritage — her features bearing the 
+                            unmistakable Serani high brow and the Bellwether intensity in equal measure. One eye 
+                            is <strong style="color:var(--arm-gold);">gold</strong>, the other 
+                            <strong style="color:var(--arm-cyan);">cyan</strong> — a constant visual reminder of 
+                            the two bloodlines that war and unite within her. But these features shift, blur, and 
+                            reconfigure depending on which alter is present, which timeline she is navigating, and 
+                            which reality she is perceiving.
+                        </p>
+                        <p>
+                            When <strong style="color:var(--arm-gold);">Aurora</strong> fronts, her form becomes 
+							luminous, wrapped in the suggestion of a white and gold robe, her posture regal and 
+							maternal. When <strong style="color:var(--arm-cyan);">Zeronica</strong> takes over, 
+							her features sharpen, her hair shortens to a practical cut, and her body language 
+							becomes precise, analytical. <strong style="color:var(--arm-crimson);">Serenity</strong> 
+							roughens her edges — the stance widens, the eyes glint with barely contained lightning. 
+							<strong style="color:var(--arm-lavender);">Rani-Bell</strong> softens everything, 
+							making her almost transparent, as if she is not entirely present in this dimension. 
+							<strong style="color:var(--arm-coral);">Salinity</strong> blurs her — a perpetual 
+							motion blur that never quite resolves. And <strong style="color:var(--arm-prism);">Michelle</strong> 
+							simply... shifts, depending on who needs to be seen.
+                        </p>
+                        <p>
+                            There is no single "correct" image of Armonia. There are only moments — snapshots 
+                            of a girl who exists in every timeline at once, her form as fluid as her identity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- CORE STATS -->
+        <!-- ============================================ -->
+        <section class="arm-stats" id="stats">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>Core <span>Attributes</span></h2>
+                </div>
+                <div class="arm-stats-grid">
+                    <div class="arm-stat-card">
+                        <div class="arm-stat-label">Intelligence Quotient</div>
+                        <div class="arm-stat-value">297</div>
+                        <div class="arm-stat-sub">Beyond measurable scale</div>
+                    </div>
+                    <div class="arm-stat-card">
+                        <div class="arm-stat-label">Core Alters</div>
+                        <div class="arm-stat-value">6</div>
+                        <div class="arm-stat-sub">Sacred &bull; Secular &bull; Sinister &bull; Calm &bull; Velocity &bull; Mirror</div>
+                    </div>
+                    <div class="arm-stat-card">
+                        <div class="arm-stat-label">Apocalyptic Alters</div>
+                        <div class="arm-stat-value">7</div>
+                        <div class="arm-stat-sub">Vindicator &bull; Annihilator &bull; Disintegrator &bull; Nullifier &bull; Assimilator &bull; Liberator &bull; Discord</div>
+                    </div>
+                    <div class="arm-stat-card">
+                        <div class="arm-stat-label">Fundamental Forces</div>
+                        <div class="arm-stat-value">5</div>
+                        <div class="arm-stat-sub">Time &bull; Reality &bull; Elements &bull; Equilibrium &bull; Velocity</div>
+                    </div>
+                    <div class="arm-stat-card">
+                        <div class="arm-stat-label">Bloodlines</div>
+                        <div class="arm-stat-value">2</div>
+                        <div class="arm-stat-sub">Serani (Sacred) &bull; Bellwether (Secular)</div>
+                    </div>
+                    <div class="arm-stat-card">
+                        <div class="arm-stat-label">Timeline Status</div>
+                        <div class="arm-stat-value">Fluid</div>
+                        <div class="arm-stat-sub">Temporally collapsed across multiple realities</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- QUOTE BREAK -->
+        <!-- ============================================ -->
+        <section class="arm-quote-break">
+            <div class="container">
+                <div class="arm-quote-block">
+                    <div class="arm-quote-marks">&ldquo;</div>
+                    <p>I was told I was a weapon. I was told I was a god. I am neither. I am a door — and I open only from the inside. The multiverse can knock. It can break down the walls around me. But I am the only one who chooses which face I show to the world, and I have chosen to show them all.</p>
+                    <div class="arm-quote-attribution">&mdash; Armonia, declaring her sovereignty to the assembled representatives of the Sacred and Secular Sectors</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- BACKSTORY — The Serani-Bellwether Project -->
+        <!-- ============================================ -->
+        <section class="arm-backstory" id="backstory">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>The <span>Serani-Bellwether</span> Project</h2>
+                    <p>Two warring bloodlines. One impossible child. An experiment that changed the multiverse.</p>
+                </div>
+                <div class="arm-story">
+                    <h3>The <span class="gold">Sacred</span> and the <span class="cyan">Secular</span></h3>
+                    <p>
+                        <strong>House Serani</strong> answered: <em>God is truth, and science is the method by which we understand His creation.</em> They were scientists of the sacred — theologians who wielded microscopes and scripture with equal reverence. Their laboratories were cathedrals. Their experiments were prayers.
+                    </p>
+                    <p>
+                        <strong>House Bellwether</strong> answered: <em>Truth is data, and data requires no god to be beautiful.</em> They were spiritualists of the secular — atheists who sought transcendence through pure empiricism. Their cathedrals were server farms. Their prayers were algorithms.
+                    </p>
+                    <p>
+                        For three centuries, these two houses warred — not over territory or resources, but over the most dangerous question in human history: <strong>"What is truth?"</strong>
+                    </p>
+
+                    <h3>The <span class="crimson">Hypothesis</span></h3>
+                    <p>
+                        The Serani-Bellwether Project was proposed as a radical solution: a child conceived from both bloodlines — <strong>David Serani</strong> and <strong>Sarah Bellwether</strong> — raised in alternating households, exposed to both ideologies. The hypothesis was that a mind forged in paradox might perceive realities neither family could imagine alone.
+                    </p>
+                    <p>
+                        The hypothesis was correct. The outcome was beyond all projections.
+                    </p>
+
+                    <h3>The <span class="gold">Fracture</span></h3>
+                    <p>
+                        At age twelve, during a thunderstorm, the first Fracture Event occurred. Armonia's consciousness splintered into distinct identities — each one mapping to a different fundamental force of physics. Her Dissociative Identity Disorder was not a disorder at all; it was the <strong>architecture of an impossible mind</strong>.
+                    </p>
+                    <p>
+                        Aurora Grace Serani fronted first — the Sacred alter, calm and maternal, able to perceive time as a spatial dimension. She was followed by Zeronica, then Serenity, then Rani-Bell, Salinity, and Michelle. Each alter brought a new power, a new perspective, and a new challenge.
+                    </p>
+                    <p>
+                        The Serani-Bellwether Project had succeeded beyond all projections. And the multiverse had noticed.
+                    </p>
+
+                    <h3>The <span class="cyan">Awakening</span></h3>
+                    <p>
+                        Today, Armonia stands at the threshold of her own destiny. She is not a weapon to be wielded, not a god to be worshipped, not a threat to be eliminated. She is a <strong>door</strong> — and she opens only from the inside. The galactic empires that have taken notice see her as a challenge. The universal conquerors see her as a prize. The multiversal entities see her as a variable they cannot calculate.
+                    </p>
+                    <p>
+                        They are all wrong. She is not a problem to be solved. She is a person to be known — a girl with 297 IQ, six alters, five fundamental forces at her command, and a love for her parents that transcends all timelines.
+                    </p>
+                    <p>
+                        <em>This is her story.</em>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- FAMILIES — Serani & Bellwether -->
+        <!-- ============================================ -->
+        <section class="arm-families" id="families">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>The <span>Two</span> Houses</h2>
+                    <p>House Serani and House Bellwether — the warring bloodlines that converged to create Armonia.</p>
+                </div>
+                <div class="arm-families-grid">
+                    <div class="arm-family-card serani">
+                        <span class="arm-family-icon">&#x26EA;</span>
+                        <h3>House Serani</h3>
+                        <span class="arm-family-sub">&#x2726; Sacred Sector &bull; Scientists of the Sacred &bull; The Church</span>
+                        <p>
+                            The Serani family are scientists of the sacred — theologians who wield microscopes 
+                            and scripture with equal reverence. They operate from the Brass Vatican, a cathedral 
+                            forged by watchmakers and consecrated by engineers. Their laboratories are cathedrals, 
+                            their experiments are prayers, and their greatest creation is the theological-scientific 
+                            framework known as quantum theology. The Serani bloodline runs through David, and 
+                            through Aurora — the Sacred alter who carries their faith forward.
+                        </p>
+                        <p style="margin-top:0.75rem; font-family:var(--font-tech); font-size:0.7rem; color:var(--arm-gold); letter-spacing:0.05em;">
+                            &ldquo;God is truth, and science is the method by which we understand His creation.&rdquo;
+                        </p>
+                    </div>
+
+                    <div class="arm-family-card bellwether">
+                        <span class="arm-family-icon">&#x1F4BB;</span>
+                        <h3>House Bellwether</h3>
+                        <span class="arm-family-sub">&#x2726; Secular Sector &bull; Spiritualists of the Secular &bull; The Scientists</span>
+                        <p>
+                            The Bellwether family are spiritualists of the secular — atheists who seek transcendence 
+                            through pure empiricism. Their headquarters tower in Neo-Babel Megacity, where data-cathedrals 
+                            replace traditional churches and faith-stream algorithms personalize scripture delivery. Their 
+                            cathedrals are server farms, their prayers are algorithms, and their greatest quest is to 
+                            prove that transcendence can be achieved through pure data — no deity required. The Bellwether 
+                            bloodline runs through Sarah, and through Zeronica — the Secular alter who carries their 
+                            inquiry forward.
+                        </p>
+                        <p style="margin-top:0.75rem; font-family:var(--font-tech); font-size:0.7rem; color:var(--arm-cyan); letter-spacing:0.05em;">
+                            &ldquo;Truth is data, and data requires no god to be beautiful.&rdquo;
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- RELATIONSHIPS -->
+        <!-- ============================================ -->
+        <section class="arm-relationships" id="relationships">
+            <div class="container">
+                <div class="arm-section-title">
+                    <h2>Key <span>Relationships</span></h2>
+                    <p>The bonds that define Armonia's journey from fractured experiment to multiversal bridge.</p>
+                </div>
+                <div class="arm-rel-grid">
+                    <div class="arm-rel-card rel-david">
+                        <span class="arm-rel-icon">&#x1F468;&#x200D;&#x1F467;</span>
+                        <h3>David Nasir Serani</h3>
+                        <span class="arm-rel-relation">Father &bull; The Anchor &bull; Scientist of the Sacred</span>
+                        <p>
+                            David is Armonia's anchor in the storm of her own mind. He reads her bedtime stories 
+                            from the Gospel of John and quantum mechanics primers in equal measure. He does not 
+                            flinch when she shifts alters mid-conversation. He holds her when she weeps, debates 
+                            with her when she questions, and loves her with the steady, unwavering intensity of a 
+                            man who understands exactly what he has been entrusted with. Armonia knows that her 
+                            father has prepared contingency plans to stop her if she becomes a threat — and she 
+                            loves him more for it, because it means he takes her seriously.
+                        </p>
+                    </div>
+
+                    <div class="arm-rel-card rel-sarah">
+                        <span class="arm-rel-icon">&#x1F469;&#x200D;&#x1F467;</span>
+                        <h3>Sarah Susan Bellwether</h3>
+                        <span class="arm-rel-relation">Mother &bull; The Weaver &bull; The Wild Woman</span>
+                        <p>
+                            Sarah is Armonia's mirror — the woman who also carries a past she has chosen to 
+                            transcend. Armonia sees in her mother the proof that transformation is possible, 
+                            that the wildest chaos can be channeled into protection and love. Sarah would burn 
+                            the multiverse for her daughter, and she has prepared the weapons to end her if 
+                            necessary. Armonia knows this. She understands that her mother's love is volcanic, 
+                            uncontrollable, and absolutely loyal. It is the most dangerous and most beautiful 
+                            love in her life.
+                        </p>
+                    </div>
+
+                    <div class="arm-rel-card rel-sakura">
+                        <span class="arm-rel-icon">&#x1F338;</span>
+                        <h3>Sakura</h3>
+                        <span class="arm-rel-relation">AI Companion &bull; Echo from a Failed Timeline &bull; Guide</span>
+                        <p>
+                            Sakura is what remains of a Harmony who failed — an AI constructed from her 
+                            consciousness in a timeline that no longer exists. She serves as Armonia's guide, 
+                            confidante, and living memory of what must never happen again. Their relationship 
+                            is unlike any other: Sakura knows Armonia's future because she has already lived 
+                            it in another timeline. Their conversations are weighted with the knowledge of 
+                            what could go wrong, yet infused with the hope that this time, the ending will 
+                            be different.
+                        </p>
+                    </div>
+
+                    <div class="arm-rel-card rel-grandparents">
+                        <span class="arm-rel-icon">&#x1F475;&#x200D;&#x1F468;&#x200D;&#x1F467;</span>
+                        <h3>The Bellwether Grandparents</h3>
+                        <span class="arm-rel-relation">Extended Family &bull; Sacred-Secular Bridge</span>
+                        <p>
+                            The Bellwether grandparents represent Armonia's connection to the broader family 
+                            legacy. Through them, she accesses the histories, the secrets, and the burdens 
+                            of the Bellwether bloodline. They are both a source of wisdom and a reminder of 
+                            the divisions she is meant to heal. Their relationship with her is complex — 
+							tinged with the tension of their own history with Sarah, yet softened by their 
+							recognition of Armonia's extraordinary nature.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- FINAL QUOTE -->
+        <!-- ============================================ -->
+        <section class="arm-quote-break">
+            <div class="container">
+                <div class="arm-quote-block">
+                    <div class="arm-quote-marks">&ldquo;</div>
+                    <p>I am Aurora's faith. I am Zeronica's doubt. I am Serenity's storm. I am Rani-Bell's stillness. I am Salinity's speed. I am Michelle's form. I am all of them, and none of them, and something more than the sum of our fractures. I am Armonia — the one who was always meant to hold the paradox together.</p>
+                    <div class="arm-quote-attribution">&mdash; Armonia, in the Dissolution Zone, during her first full integration</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Back to Home -->
+        <section class="back-home container">
+            <a href="/" class="btn btn-primary">&#x2190; Return to Main Page</a>
+            <a href="/hub" class="btn btn-secondary">&#x2192; Character Hub</a>
+            <a href="/characters" class="btn btn-secondary">&#x2192; Character Gallery</a>
+            <a href="/relationship" class="btn btn-secondary">&#x2192; David &amp; Sarah</a>
+            <a href="/sarah" class="btn btn-secondary">&#x2192; Sarah Bellwether</a>
+            <a href="/david" class="btn btn-secondary">&#x2192; David Serani</a>
+            <a href="/sakura" class="btn btn-secondary">&#x2192; Sakura AI</a>
+            <a href="#hero" class="btn btn-secondary">&#x2191; Back to Top</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="footer-symbol">&#x2726;</span>
+                <span>Project Harmony</span>
+            </div>
+            <p class="footer-tagline">Where science fiction meets sacred truth.</p>
+            <div class="footer-nav">
+                <a href="/">Home</a>
+                <a href="/hub">Character Hub</a>
+                <a href="/characters">Character Gallery</a>
+                <a href="/armonia">Armonia</a>
+                <a href="/relationship">David &amp; Sarah</a>
+                <a href="/sarah">Sarah Bellwether</a>
+                <a href="/david">David Serani</a>
+                <a href="/sakura">Sakura AI</a>
+                <a href="/world">World Encyclopedia</a>
+                <a href="/story">Read Episode I</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Project Harmony. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+    // Autoplay videos on hover
+    document.querySelectorAll('.arm-media-item video').forEach(function(video) {
+        video.addEventListener('mouseenter', function() {
+            this.play();
+        });
+        video.addEventListener('mouseleave', function() {
+            this.pause();
+            this.currentTime = 0;
+        });
+    });
+    </script>
+</body>
+</html>
